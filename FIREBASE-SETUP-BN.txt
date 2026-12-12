@@ -1,0 +1,18 @@
+মোবাইল থেকে পূর্ণ নিয়ন্ত্রণ চালুর জন্য পরবর্তী সেটআপ
+
+আপনার প্রয়োজন:
+- Firebase project (ফ্রি Spark plan দিয়ে শুরু)
+- Firebase Authentication: Email/Password অথবা Google sign-in
+- Cloud Firestore database
+- Admin allowlist: কেবল আপনার নির্দিষ্ট Gmail-কে admin করা
+- Firestore Security Rules: শুধু অনুমোদিত admin পণ্য/স্টক/অর্ডার পরিবর্তন করবে
+- Public website: পণ্য পড়তে পারবে; অর্ডার তৈরি করতে পারবে; অন্য গ্রাহকের অর্ডার পড়তে পারবে না
+
+নিরাপত্তা:
+1. Gmail password, OTP বা recovery code কাউকে দেবেন না।
+2. Firebase config সাধারণত ওয়েব অ্যাপে ব্যবহৃত হয়, কিন্তু নিরাপত্তা Firestore Rules ও Authentication দিয়ে নিশ্চিত করতে হয়।
+3. Firestore কখনো Test mode-এ রেখে লাইভ করবেন না।
+4. পেমেন্ট তথ্য/কার্ড নম্বর নিজে সংরক্ষণ করবেন না।
+5. Firebase billing account যুক্ত না করে Spark free plan-এ থাকুন; quota ছাড়ালে সার্ভিস সীমিত/বন্ধ হতে পারে।
+
+এই স্টার্টার প্যাকেজে Firebase credentials নেই। পরের ধাপে আপনার Gmail ঠিকানা (পাবলিকভাবে প্রকাশ করতে চান না এমন ঠিকানা চ্যাটে না দিলেও চলবে) ব্যবহার করে Firebase Console-এ project তৈরি এবং নিরাপদ admin access সেটআপ করতে হবে।
